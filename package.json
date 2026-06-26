@@ -1,0 +1,21 @@
+{
+  "name": "llm-tools-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "demo": "node examples/01-openai-tool-calling.mjs",
+    "example:tools": "node examples/01-openai-tool-calling.mjs",
+    "example:react": "node examples/02-react-web-search.mjs",
+    "example:plan": "node examples/03-plan-and-solve-web-search.mjs",
+    "example:reflection": "node examples/04-reflection-code-generation.mjs",
+    "example:autogen": "node examples/05-autogen-software-team.mjs",
+    "example:agentscope": "node examples/06-agentscope-roundtable-vote.mjs",
+    "example:camel": "node examples/07-camel-role-play-ebook.mjs",
+    "example:langgraph": "node examples/08-langgraph-reflection-graph.mjs",
+    "check": "node --check examples/01-openai-tool-calling.mjs && node --check examples/02-react-web-search.mjs && node --check examples/03-plan-and-solve-web-search.mjs && node --check examples/04-reflection-code-generation.mjs && node --check examples/05-autogen-software-team.mjs && node --check examples/06-agentscope-roundtable-vote.mjs && node --check examples/07-camel-role-play-ebook.mjs && node --check examples/08-langgraph-reflection-graph.mjs && node --check src/openai-client.mjs && node --check src/memory.mjs && node --check src/tool-loop.mjs && node --check src/core/agent.mjs && node --check src/core/artifact-store.mjs && node --check src/core/markdown-html.mjs && node --check src/core/message.mjs && node --check src/patterns/agentscope/agent-base.mjs && node --check src/patterns/agentscope/console.mjs && node --check src/patterns/agentscope/index.mjs && node --check src/patterns/agentscope/msg-hub.mjs && node --check src/patterns/agentscope/msg.mjs && node --check src/patterns/agentscope/pipeline.mjs && node --check src/patterns/autogen/assistant-agent.mjs && node --check src/patterns/autogen/index.mjs && node --check src/patterns/autogen/round-robin-team.mjs && node --check src/patterns/autogen/termination.mjs && node --check src/patterns/autogen/user-proxy-agent.mjs && node --check src/patterns/camel/console.mjs && node --check src/patterns/camel/inception-prompt.mjs && node --check src/patterns/camel/index.mjs && node --check src/patterns/camel/role-agent.mjs && node --check src/patterns/camel/role-playing-session.mjs && node --check src/patterns/langgraph/console.mjs && node --check src/patterns/langgraph/graph.mjs && node --check src/patterns/langgraph/index.mjs && node --check src/tools/code-evaluator.mjs && node --check src/tools/travel.mjs && node --check src/tools/web-search.mjs && node --check src/trace.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
